@@ -1,0 +1,1 @@
+npm install bootstrap oazapfts @oazapfts/runtime

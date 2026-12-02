@@ -1,0 +1,27 @@
+# Profiles active by default
+spring:
+  profiles:
+    active: dev
+
+  # File-based H2 database configuration
+  datasource:
+    driver-class-name: org.h2.Driver
+    url: jdbc:h2:file:~/h2/data/WorkLogDb;AUTO_SERVER=TRUE
+    username: sa
+    password: ""
+
+  # JPA/Hibernate configuration
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: false
+    open-in-view: true
+
+logging:
+  level:
+    # Suppress Hibernate's informational database and connection pool details.
+    org.hibernate.orm.connections.pooling: warn
+
+#springdoc:
+#  api-docs.path: /v3/api-docs       # springdoc.api-docs.path: /v3/api-docs
+#  swagger-ui.path: /swagger-ui.html # swagger-ui custom path (default)
